@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Album K-Pop Jakarta</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Kpop<span>Store</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About Us</a></li>
+        </ul>
+        <div class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Koleksi Album K-Pop Terlengkap</h1>
+            <p>Sedia album original BTS, Blackpink, TXT, ILLIT, & Enhypen. Pengiriman aman dari Jakarta!</p>
+            <a href="#products" class="btn">Belanja Sekarang</a>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <h2 class="section-title">Katalog Album</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://ibighit.com/bts/images/bts/discography/proof/discography-cover.png" alt="BTS Album">
+                </div>
+                <div class="card-info">
+                    <h3>BTS - Proof (Standard)</h3>
+                    <p class="price">Rp 850.000</p>
+                    <button class="cart-btn"><i class="fas fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://id-test-11.slatic.net/p/e66e746a8968949583a48e788c03e912.jpg" alt="Blackpink Album">
+                </div>
+                <div class="card-info">
+                    <h3>Blackpink - Born Pink</h3>
+                    <p class="price">Rp 450.000</p>
+                    <button class="cart-btn"><i class="fas fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://ibighit.com/txt/images/txt/discography/tomorrow/tomorrow-cover.png" alt="TXT Album">
+                </div>
+                <div class="card-info">
+                    <h3>TXT - Minisode 3</h3>
+                    <p class="price">Rp 320.000</p>
+                    <button class="cart-btn"><i class="fas fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://beliftlab.com/images/illit/discography/super_real_me/album_cover.jpg" alt="ILLIT Album">
+                </div>
+                <div class="card-info">
+                    <h3>ILLIT - Super Real Me</h3>
+                    <p class="price">Rp 280.000</p>
+                    <button class="cart-btn"><i class="fas fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://beliftlab.com/images/enhypen/discography/orange_blood/album_cover.jpg" alt="Enhypen Album">
+                </div>
+                <div class="card-info">
+                    <h3>Enhypen - Orange Blood</h3>
+                    <p class="price">Rp 310.000</p>
+                    <button class="cart-btn"><i class="fas fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <h2>Tentang Kami</h2>
+            <p>Website Album K-Pop adalah toko online berbasis di <strong>Jakarta</strong> yang berdedikasi untuk menyediakan merchandise dan album K-Pop original langsung dari Korea Selatan.</p>
+            <p>Kami melayani pengiriman ke seluruh Indonesia dengan standar packing ekstra aman (bubble wrap & box).</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 K-Pop Store Jakarta. Website dibuat untuk tugas sekolah/proyek GitHub.</p>
+        <div class="socials">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-tiktok"></i>
+        </div>
+    </footer>
+
+    <script>
+        const cartBtns = document.querySelectorAll('.cart-btn');
+        const cartCount = document.getElementById('cart-count');
+        let count = 0;
+
+        cartBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                count++;
+                cartCount.innerText = count;
+                alert('Album berhasil masuk keranjang belanja!');
+            });
+        });
+    </script>
+</body>
+</html>
